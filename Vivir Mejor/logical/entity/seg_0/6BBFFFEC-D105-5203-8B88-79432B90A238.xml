@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6BBFFFEC-D105-5203-8B88-79432B90A238" name="CONTRATO">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:15:06 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_contrato" id="DC1FE0D0-E58D-83F8-D295-E41090BEB182">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:15:32 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_inicio" id="9E0239B2-617D-E481-E2D3-C06FCB2BE36C">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:16:04 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_termino" id="C587770F-45A9-C895-6A63-8DF4CB1B3FB3">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:16:18 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_financiamiento" id="D9DB9CDA-49EB-971F-1DBF-6728F3475D2F">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:16:35 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="B004D44C-0960-0588-8334-DCAEC674DE39">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:28:21 UTC</createdTime>
+<generatorID>9B91EBBA-44B6-8CA6-FD6A-BD96D18EA675</generatorID>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>76C2CB5F-5ADD-BDFC-E9FB-09A8FD36B3ED</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="06B15BDE-55DF-8127-A15C-C1DF7881E358" name="CONTRATO PK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:15:58 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DC1FE0D0-E58D-83F8-D295-E41090BEB182</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

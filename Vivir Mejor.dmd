@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Vivir Mejor" id="09AA0E13-2E33-8F38-8A59-CBAC07041F0C" version="3.5">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 11:24:50 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>09AA0E13-2E33-8F38-8A59-CBAC07041F0C</designId>
+</OSDM_Design>

@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="197370BA-69A8-AFC7-33F5-21CA96A53677" name="MEDICO">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 11:51:10 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>0EADE05B-D23C-50D3-8581-B3745B6E0269</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="especialidad " id="E786148A-DCC7-446A-2A9F-AACF3E536B27">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 11:51:36 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="F61FE5F8-DC5B-4729-1328-F0B754426CBF">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:30:14 UTC</createdTime>
+<generatorID>C3DADD62-AC31-4B6F-747B-E73DD6FCBC90</generatorID>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<referedAttribute>2E8E7AD7-6A4D-125B-7CE2-F8FCDF3235DE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_residencia " id="14B74B54-1C4A-BF5D-0A49-016F2128A545">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:30:14 UTC</createdTime>
+<generatorID>C3DADD62-AC31-4B6F-747B-E73DD6FCBC90</generatorID>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<referedAttribute>C2525DCA-062A-E441-6713-CB00FA32A77C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_supervisor" id="B9A0E986-1276-52CD-D02B-529EB21FF751">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:39:19 UTC</createdTime>
+<generatorID>F75E8F00-C79B-E476-7ED9-53D2D20FAFAB</generatorID>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<referedAttribute>FCB46C61-5311-0471-C1C7-6C8EE651C0DE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A65207F5-904E-BE89-398B-9DD91608DEDE" name="MEDICO PK">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:39:19 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B9A0E986-1276-52CD-D02B-529EB21FF751</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

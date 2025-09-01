@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_9" directorySegmentName="seg_0" id="F75E8F00-C79B-E476-7ED9-53D2D20FAFAB">
+<createdBy>Cristobal</createdBy>
+<createdTime>2025-09-01 12:39:19 UTC</createdTime>
+<ownerDesignName>Vivir Mejor</ownerDesignName>
+<engineerTo>
+<item key="E2F99A38-C8D3-E6FC-926A-4133CEF514C6" value="true"/>
+</engineerTo>
+<sourcePk>3D6F7E1E-CA66-51AE-3C51-3FB14A4804F1</sourcePk>
+<identifying>true</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>77362668-B001-9185-631F-57D04DDB8F81</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>197370BA-69A8-AFC7-33F5-21CA96A53677</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
